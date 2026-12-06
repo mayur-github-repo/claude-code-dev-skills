@@ -25,7 +25,7 @@ changes" or "write tests for OrderService" works without the slash command.
 ## Requirements
 
 - Claude Code with plugin support (built and tested with 2.1.206).
-- `git` and `python3` (3.9 or later) on your `PATH`. The hook and the history script use only the
+- `git` and `python3` (3.10 or later) on your `PATH`. The hook and the history script use only the
   Python standard library.
 - For the skills to run tests: your project's own build tool (`mvn`, `gradle`, `npm`, `npx`).
 
@@ -301,7 +301,7 @@ hooks/self-test.sh
 ```
 
 The GitHub Actions workflow in [.github/workflows/validate.yml](.github/workflows/validate.yml) runs
-YAML lint, a JSON syntax check, `validate_manifests.py` and the self-test on Python 3.9 and 3.13,
+YAML lint, a JSON syntax check, `validate_manifests.py` and the self-test on Python 3.10 and 3.14,
 and `claude plugin validate --strict` with the published Claude Code CLI.
 
 ## License
