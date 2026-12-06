@@ -1,0 +1,22 @@
+# Used only by find_past_fixes.py (passed with git -c core.attributesFile=...).
+# Turns on git's built-in hunk-header drivers so diffs name the enclosing method.
+# A repository's own .gitattributes still takes precedence over this file.
+*.java   diff=java
+*.kt     diff=kotlin
+*.kts    diff=kotlin
+*.py     diff=python
+*.cs     diff=csharp
+*.go     diff=golang
+*.rb     diff=ruby
+*.rs     diff=rust
+*.php    diff=php
+*.c      diff=cpp
+*.h      diff=cpp
+*.cc     diff=cpp
+*.cpp    diff=cpp
+*.hpp    diff=cpp
+*.sh     diff=bash
+*.css    diff=css
+*.scss   diff=css
+*.html   diff=html
+*.md     diff=markdown

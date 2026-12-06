@@ -1,0 +1,9 @@
+{
+  "timeout": 90,
+  "checks": [
+    { "glob": "*.ts", "command": ["npx", "--no-install", "eslint", "{file}"] },
+    { "glob": "*.html", "command": ["npx", "--no-install", "prettier", "--check", "{file}"] },
+    { "glob": "src/main/java/**/*.java", "command": ["mvn", "-q", "-o", "compile"] },
+    { "glob": "*.json", "command": ["python3", "-m", "json.tool", "{file}"] }
+  ]
+}

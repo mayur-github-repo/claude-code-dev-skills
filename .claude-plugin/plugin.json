@@ -1,0 +1,15 @@
+{
+  "name": "dev-skills",
+  "displayName": "Dev Skills",
+  "version": "0.1.0",
+  "description": "Developer workflow skills for Claude Code: diff review for correctness bugs, safe SonarQube fixes, behaviour-focused unit tests, a defect-history check before commit, and a post-edit check hook.",
+  "author": {
+    "name": "Mayur Borse",
+    "email": "borse.mayur007@gmail.com",
+    "url": "https://github.com/mayur-github-repo"
+  },
+  "homepage": "https://github.com/mayur-github-repo/claude-code-dev-skills",
+  "repository": "https://github.com/mayur-github-repo/claude-code-dev-skills",
+  "license": "MIT",
+  "keywords": ["code-review", "sonarqube", "unit-tests", "junit", "vitest", "jest", "git", "hooks"]
+}

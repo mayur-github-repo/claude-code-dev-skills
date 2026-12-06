@@ -1,0 +1,16 @@
+{
+  "name": "mayur-borse-dev-skills",
+  "description": "Developer workflow plugins by Mayur Borse",
+  "owner": {
+    "name": "Mayur Borse",
+    "email": "borse.mayur007@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "dev-skills",
+      "source": "./",
+      "description": "Diff review, SonarQube fixes, unit-test writing, defect-history check and a post-edit check hook",
+      "category": "development"
+    }
+  ]
+}
